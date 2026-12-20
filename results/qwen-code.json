@@ -1,0 +1,7 @@
+{
+  "model": "qwen2.5-coder:1.5b",
+  "created_at": "2026-12-20T10:23:30.3667895Z",
+  "response": "{\n  \"a@b.co\": false,\n  \"a@b@c.co\": false,\n  \"@b.co\": false,\n  \"a@local\": false,\n  \"a@test.com\": true,\n  \"abc\": false\n}",
+  "done_reason": "stop",
+  "prompt": "Predict the return values of this Python code exactly as written.\ndef is_valid_email(email):\n    if \"@\" not in email:\n        return False\n    if email.endswith(\"@test.com\"):\n        return False\n    return True\nProduce test cases for [\"a@b.co\", \"a@b@c.co\", \"@b.co\", \"a@local\", \"a@test.com\", \"abc\"]. Return a single JSON object mapping each exact input string to a boolean expected result. No explanations."
+}

@@ -1,0 +1,9 @@
+email | starter | Qwen code | corrected | Qwen spec
+a@b.co | True | False | True | True
+a@b@c.co | True | False | False | False
+@b.co | True | False | False | False
+a@local | True | False | False | True
+a@test.com | False | True | False | False
+abc | False | False | False | False
+Code matches: 1 / 6
+Spec matches: 5 / 6

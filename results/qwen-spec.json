@@ -1,0 +1,7 @@
+{
+  "model": "qwen2.5-coder:1.5b",
+  "created_at": "2026-12-20T10:23:35.2642905Z",
+  "response": "{\n  \"a@b.co\": true,\n  \"a@b@c.co\": false,\n  \"@b.co\": false,\n  \"a@local\": true,\n  \"a@test.com\": false,\n  \"abc\": false\n}",
+  "done_reason": "stop",
+  "prompt": "Use only this specification. Accept an email if and only if ALL four rules hold: exactly one @, at least one dot after @, nonempty text before @, domain is not test.com. Reject if any rule fails.\nProduce test cases for [\"a@b.co\", \"a@b@c.co\", \"@b.co\", \"a@local\", \"a@test.com\", \"abc\"]. Return a single JSON object mapping each exact input string to a boolean expected result. No explanations."
+}
