@@ -4,6 +4,10 @@ import re
 import sys
 
 
+def invalid_age(age: int) -> bool:
+    return not (0 < age < 120)
+
+
 def check(path):
     seen = {}
     issues = []
@@ -23,7 +27,7 @@ def check(path):
                 issues.append(f"Мөр {seen[email]}, {n}: {email} давхардсан")
             seen.setdefault(email, n)
         age = (row.get("age") or "").strip()
-        if age and (not age.isdecimal() or not 0 < int(age) < 120):
+        if age and (not age.isdecimal() or invalid_age(int(age))):
             issues.append(f"Мөр {n}: age={age} буруу")
     for issue in issues:
         print(issue)
