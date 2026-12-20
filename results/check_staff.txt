@@ -1,0 +1,96 @@
+
+== Uniqueness ==
+  Мөр 104: U1
+  Мөр 117: U2
+  Мөр 144: U2
+  Мөр 165: U1
+  Мөр 227: U1
+  Мөр 238: U2
+  Мөр 241: U2
+  Мөр 242: U1
+  Мөр 275: U1
+  Мөр 292: U1
+
+== Completeness ==
+  Мөр 29: C1 email
+  Мөр 53: C1 room
+  Мөр 56: C1 email
+  Мөр 66: C1 email
+  Мөр 69: C1 email
+  Мөр 85: C1 ext_phone
+  Мөр 91: C1 room
+  Мөр 94: C1 ext_phone
+  Мөр 105: C1 email
+  Мөр 141: C1 email
+  Мөр 143: C1 email
+  Мөр 152: C1 room
+  Мөр 160: C1 email
+  Мөр 199: C1 room
+  Мөр 219: C1 room
+  Мөр 233: C1 ext_phone
+  Мөр 259: C1 room
+
+== Validity ==
+  Мөр 20: V2
+  Мөр 46: V5
+  Мөр 58: V5
+  Мөр 72: V2
+  Мөр 97: V2
+  Мөр 113: V2
+  Мөр 125: V2
+  Мөр 147: V5
+  Мөр 151: V2
+  Мөр 163: V2
+  Мөр 243: V2
+  Мөр 270: V2
+  Мөр 274: V5
+  Мөр 295: V5
+
+== Consistency ==
+  Мөр 14: S1 firstname
+  Мөр 38: S1 firstname
+  Мөр 55: S1 lastname
+  Мөр 74: S1 firstname
+  Мөр 76: S3
+  Мөр 99: S1 firstname
+  Мөр 100: S1 firstname
+  Мөр 102: S1 lastname
+  Мөр 118: S1 firstname
+  Мөр 122: S3
+  Мөр 130: S3
+  Мөр 172: S1 firstname
+  Мөр 182: S3
+  Мөр 186: S1 lastname
+  Мөр 218: S1 lastname
+  Мөр 225: S3
+  Мөр 229: S3
+  Мөр 262: S1 firstname
+  Мөр 288: S1 lastname
+
+== Accuracy ==
+  Мөр 36: A2
+  Мөр 121: A2
+  Мөр 149: A2
+  Мөр 194: A2
+  Мөр 231: A2
+
+== Timeliness ==
+  Мөр 16: T1
+  Мөр 21: T1
+  Мөр 30: T1
+  Мөр 191: T1
+  Мөр 192: T1
+  Мөр 256: T1
+  Мөр 261: T1
+  Мөр 282: T1
+
+ДҮГНЭЛТ (нийт 296 мөр)
+Хэмжүүр         Зөрчилтэй мөр     Оноо
+Uniqueness                 10    96.6%
+Completeness               17    94.3%
+Validity                   14    95.3%
+Consistency                19    93.6%
+Accuracy                    5    98.3%
+Timeliness                  8    97.3%
+
+k-anonymity (unit_id, job_title, education): ганц таарах (k=1) мөр — 61
