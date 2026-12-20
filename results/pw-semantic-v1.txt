@@ -1,0 +1,8 @@
+
+Running 1 test using 1 worker
+
+(node:4564) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [chromium] › tests_pw\login.spec.ts:24:5 › семантик — demo-v1.html (587ms)
+
+  1 passed (1.8s)
