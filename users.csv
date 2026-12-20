@@ -1,0 +1,21 @@
+name,email,age,country,role
+Ari Bilo,lab0@example.org,19,MN,reader
+Cami Daro,lab1@example.org,21,JP,editor
+Eri Faso,lab2@example.org,23,UK,reader
+Gali Hano,lab3@example.org,25,MN,editor
+Iri Juno,lab4@example.org,27,JP,reader
+Kali Liro,lab5@example.org,29,UK,editor
+Mari Navo,lab6@example.org,31,MN,reader
+Oli Piro,lab7@example.org,33,JP,editor
+Rami Seno,lab8@example.org,35,UK,reader
+Tuli Varo,lab9@example.org,37,MN,editor
+Vani Xilo,lab10@example.org,39,JP,reader
+Yuri Zano,lab11@example.org,41,UK,editor
+Beli Runo,lab12@example.org,43,MN,reader
+Davi Leno,lab13@example.org,45,JP,editor
+Fani Kiro,lab14@example.org,47,UK,reader
+Holi Niro,lab15@example.org,49,MN,editor
+Jani Mero,lab16@example.org,51,JP,reader
+Lumi Taro,lab17@example.org,53,UK,editor
+Neli Vilo,lab18@example.org,55,MN,reader
+Pavi Saro,lab19@example.org,57,JP,editor
